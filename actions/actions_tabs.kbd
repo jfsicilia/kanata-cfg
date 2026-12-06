@@ -21,36 +21,36 @@
 (defvar
   ;; == tabs ===============================================================
 
-  (t! 7app_action action_tabs+spc (push-msg "NOTIFY: Select tabs not implemented") yazi chrome dolphin firefox nvim obsidian tmux)
+  (t! 7app_action action_tabs+spc (push-msg "NOTIFY: Select tabs not implemented") tmux yazi chrome dolphin firefox nvim obsidian)
 
-  (t! 9app_action action_tabs+l $tab_next whatsapp yazi chrome firefox nvim obsidian tmux zapzap zellij)
-  (t! 9app_action action_tabs+h $tab_prev whatsapp yazi chrome firefox nvim obsidian tmux zapzap zellij)
+  (t! 9app_action action_tabs+l $tab_next tmux whatsapp yazi chrome firefox nvim obsidian zapzap zellij)
+  (t! 9app_action action_tabs+h $tab_prev tmux whatsapp yazi chrome firefox nvim obsidian zapzap zellij)
   (t! 6app_action action_tabs+j $tab_goto_1 yazi chrome dolphin firefox nvim obsidian)
   (t! 6app_action action_tabs+k $tab_goto_last yazi chrome dolphin firefox nvim obsidian)
-  (t! 2app_action action_tabs+r XX yazi tmux)
-  (t! 7app_action action_tabs+n $tab_new yazi chrome dolphin firefox nvim obsidian tmux)
+  (t! 2app_action action_tabs+r XX tmux yazi)
+  (t! 7app_action action_tabs+n $tab_new tmux yazi chrome dolphin firefox nvim obsidian)
   (t! 1app_action action_tabs+v (push-msg "NOTIFY: Tabs Vertical not implemented") obsidian)
-  (t! 6app_action action_tabs+w $tab_close yazi chrome firefox nvim obsidian tmux)
-  (t! 6app_action action_tabs+bspc $tab_close yazi chrome firefox nvim obsidian tmux)
+  (t! 6app_action action_tabs+w $tab_close tmux yazi chrome firefox nvim obsidian)
+  (t! 6app_action action_tabs+bspc $tab_close tmux yazi chrome firefox nvim obsidian)
   (t! 5app_action action_tabs+lsft+n $tab_undo_close yazi chrome dolphin firefox obsidian)
 
   ;; == tabs go by number ==================================================
-  (t! 9app_action action_tabs+1 $tab_goto_1 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+2 $tab_goto_2 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+3 $tab_goto_3 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+4 $tab_goto_4 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+5 $tab_goto_5 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+6 $tab_goto_6 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+7 $tab_goto_7 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 9app_action action_tabs+8 $tab_goto_8 whatsapp yazi chrome dolphin firefox nvim obsidian tmux zapzap)
-  (t! 7app_action action_tabs+9 $tab_goto_last yazi chrome dolphin firefox nvim obsidian tmux)
+  (t! 9app_action action_tabs+1 $tab_goto_1 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+2 $tab_goto_2 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+3 $tab_goto_3 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+4 $tab_goto_4 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+5 $tab_goto_5 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+6 $tab_goto_6 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+7 $tab_goto_7 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 9app_action action_tabs+8 $tab_goto_8 tmux whatsapp yazi chrome dolphin firefox nvim obsidian zapzap)
+  (t! 7app_action action_tabs+9 $tab_goto_last tmux yazi chrome dolphin firefox nvim obsidian)
 
   ;; == tabs + toggle =====================================================
-  (t! 8app_action action_tabs+toggle (push-msg "NOTIFY: Toggle recent tab not implemented") yazi chrome dolphin firefox nvim obsidian tmux zellij)
+  (t! 8app_action action_tabs+toggle (push-msg "NOTIFY: Toggle recent tab not implemented") tmux yazi chrome dolphin firefox nvim obsidian zellij)
 
   ;; == tabs + move =====================================================
-  (t! 5app_action action_tabs+move+h (push-msg "NOTIFY: Move tab left not implemented") yazi chrome dolphin firefox tmux)
-  (t! 5app_action action_tabs+move+l (push-msg "NOTIFY: Move tab right not implemented") yazi chrome dolphin firefox tmux)
+  (t! 5app_action action_tabs+move+h (push-msg "NOTIFY: Move tab left not implemented") tmux yazi chrome dolphin firefox)
+  (t! 5app_action action_tabs+move+l (push-msg "NOTIFY: Move tab right not implemented") tmux yazi chrome dolphin firefox)
   (t! 4app_action action_tabs+move+j (push-msg "NOTIFY: Move tab first not implemented") yazi chrome dolphin firefox)
   (t! 4app_action action_tabs+move+k (push-msg "NOTIFY: Move tab last not implemented") yazi chrome dolphin firefox)
 )
