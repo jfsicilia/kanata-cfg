@@ -47,6 +47,8 @@ dolphin_action_omni+lsft+a     $dolphin_invert_selection
 ;; omni + rsft + a
 dolphin_action_omni+rsft+a     $dolphin_invert_selection
 
+;; ___TO_SET___ dolphin_action_omni+lsft+b            
+;; ___TO_SET___ dolphin_action_omni+rsft+b            
 ;; ___TO_SET___ dolphin_action_omni+b                 
 
 ;; omni + c
@@ -71,6 +73,8 @@ dolphin_action_omni+e          $dolphin_extract
 ;; omni + lsft + e
 dolphin_action_omni+lsft+e     $dolphin_compress
 
+;; ___TO_SET___ dolphin_action_omni+lsft+f            
+;; ___TO_SET___ dolphin_action_omni+rsft+f            
 ;; ___TO_SET___ dolphin_action_omni+f                 
 
 ;; omni + g

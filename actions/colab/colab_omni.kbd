@@ -43,6 +43,8 @@ colab_action_omni+bspc              $colab_delete
 ;; ___TO_SET___ colab_action_omni+lsft+a            
 ;; ___TO_SET___ colab_action_omni+rsft+a            
 
+;; ___TO_SET___ colab_action_omni+lsft+b            
+;; ___TO_SET___ colab_action_omni+rsft+b            
 ;; ___TO_SET___ colab_action_omni+b                 
 
 ;; ___TO_SET___ colab_action_omni+c                 
@@ -56,6 +58,8 @@ colab_action_omni+bspc              $colab_delete
 ;; ___TO_SET___ colab_action_omni+e                 
 ;; ___TO_SET___ colab_action_omni+lsft+e            
 
+;; ___TO_SET___ colab_action_omni+lsft+f            
+;; ___TO_SET___ colab_action_omni+rsft+f            
 ;; ___TO_SET___ colab_action_omni+f                 
 
 ;; ___TO_SET___ colab_action_omni+g                 

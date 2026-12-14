@@ -78,7 +78,9 @@
   (t! 5app_action action_omni+lsft+a XX tmux yazi nvim dolphin obsidian)
   (t! 5app_action action_omni+rsft+a XX tmux yazi nvim dolphin obsidian)
 
-  (t! 5app_action action_omni+b $page_up tmux yazi nvim foot obsidian)
+  (t! 1app_action action_omni+lsft+b $page_up claude)
+  (t! 1app_action action_omni+rsft+b $page_up claude)
+  (t! 6app_action action_omni+b $page_up claude tmux yazi nvim foot obsidian)
 
   (t! 6app_action action_omni+c $copy tmux yazi nvim foot dolphin obsidian)
   (t! 4app_action action_omni+lsft+c $copy_path tmux yazi nvim dolphin)
@@ -91,7 +93,9 @@
   (t! 5app_action action_omni+e XX tmux yazi nvim foot dolphin)
   (t! 5app_action action_omni+lsft+e XX tmux yazi nvim foot dolphin)
 
-  (t! 5app_action action_omni+f $page_down tmux yazi nvim foot obsidian)
+  (t! 1app_action action_omni+lsft+f $page_down claude)
+  (t! 1app_action action_omni+rsft+f $page_down claude)
+  (t! 6app_action action_omni+f $page_down claude tmux yazi nvim foot obsidian)
 
   (t! 9app_action action_omni+g XX whatsapp tmux yazi nvim chrome dolphin firefox obsidian zapzap)
 

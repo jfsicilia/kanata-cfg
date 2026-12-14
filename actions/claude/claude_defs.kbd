@@ -1,0 +1,6 @@
+(defvar
+claude_pgdn     pgdn
+claude_pgup     pgup
+claude_sft+pgdn C-end
+claude_sft+pgup C-home
+)

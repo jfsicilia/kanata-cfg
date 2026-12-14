@@ -44,6 +44,8 @@ tmux_action_omni+lsft+a            (push-msg "NOTIFY:Tmux_Omni not implemented!"
 ;; omni + rsft + a
 tmux_action_omni+rsft+a            (push-msg "NOTIFY:Tmux_Omni not implemented!")
 
+;; ___TO_SET___ tmux_action_omni+lsft+b            
+;; ___TO_SET___ tmux_action_omni+rsft+b            
 ;; omni + b
 ;; If not implemented, defaults to: pgup
 tmux_action_omni+b                 $tmux_pgup ;; prefix + PgUp (enter copy mode + page up)
@@ -70,6 +72,8 @@ tmux_action_omni+e                 (push-msg "NOTIFY:Tmux_Omni not implemented!"
 ;; omni + lsft + e
 tmux_action_omni+lsft+e            (push-msg "NOTIFY:Tmux_Omni not implemented!")
 
+;; ___TO_SET___ tmux_action_omni+lsft+f            
+;; ___TO_SET___ tmux_action_omni+rsft+f            
 ;; omni + f
 ;; If not implemented, defaults to: pgdn
 tmux_action_omni+f                 $tmux_pgdn ;; prefix + PgDn (page down, requires copy mode)

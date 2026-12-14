@@ -46,6 +46,8 @@ obsidian_action_omni+lsft+a               $obsidian_invert_selection
 ;; omni + rsft + a
 obsidian_action_omni+rsft+a               $obsidian_clear_selection
 
+;; ___TO_SET___ obsidian_action_omni+lsft+b            
+;; ___TO_SET___ obsidian_action_omni+rsft+b            
 ;; omni + b
 ;; If not implemented, defaults to: pgup
 obsidian_action_omni+b                    $obsidian_action_page_up
@@ -65,6 +67,8 @@ obsidian_action_omni+d                    $obsidian_duplicate
 ;; ___TO_SET___ obsidian_action_omni+e                 
 ;; ___TO_SET___ obsidian_action_omni+lsft+e            
 
+;; ___TO_SET___ obsidian_action_omni+lsft+f            
+;; ___TO_SET___ obsidian_action_omni+rsft+f            
 ;; omni + f
 ;; If not implemented, defaults to: pgdn
 obsidian_action_omni+f                    $obsidian_action_page_down

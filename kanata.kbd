@@ -117,6 +117,7 @@
 ;; Apps Virtual Keys =====================================================
 (defvirtualkeys
   vk_chrome       XX
+  vk_claude       XX
   vk_colab        XX
   vk_dolphin      XX
   vk_firefox      XX
@@ -143,6 +144,8 @@
 (include actions/chrome/chrome_omni.kbd)
 (include actions/chrome/chrome_panes.kbd)
 (include actions/chrome/chrome_tabs.kbd)
+(include actions/claude/claude_defs.kbd)
+(include actions/claude/claude_omni.29.kbd)
 (include actions/colab/colab_defs.kbd)
 (include actions/colab/colab_domains.kbd)
 (include actions/colab/colab_omni.kbd)

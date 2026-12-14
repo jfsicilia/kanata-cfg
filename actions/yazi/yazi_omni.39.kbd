@@ -40,6 +40,8 @@ yazi_action_omni+a                $yazi_select_all
 yazi_action_omni+lsft+a           $yazi_invert_selection
 yazi_action_omni+rsft+a           $yazi_invert_selection
 
+;; ___TO_SET___ yazi_action_omni+lsft+b            
+;; ___TO_SET___ yazi_action_omni+rsft+b            
 yazi_action_omni+b                $yazi_preview_seek_up
 
 yazi_action_omni+c                $yazi_yank
@@ -53,6 +55,8 @@ yazi_action_omni+d                $yazi_duplicate
 yazi_action_omni+e                $yazi_extract
 yazi_action_omni+lsft+e           $yazi_compress
 
+;; ___TO_SET___ yazi_action_omni+lsft+f            
+;; ___TO_SET___ yazi_action_omni+rsft+f            
 yazi_action_omni+f                $yazi_preview_seek_down
 
 yazi_action_omni+g                $yazi_goto_interactive

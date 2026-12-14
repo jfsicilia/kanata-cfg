@@ -66,6 +66,10 @@ $copilot|sessions  $action_omni+copilot
 
 (deflayermap (omni+lsft_layer)
   $invert|keyb (t! invert_apps_sort $toggle_omni+lsft_layer)
+
+  b $action_omni+lsft+b
+  f $action_omni+lsft+f
+
   e $action_omni+lsft+e
   a $action_omni+lsft+a
   n $action_omni+lsft+n
@@ -87,6 +91,10 @@ $copilot|sessions  $action_omni+copilot
   ;; +rsft+ action, or fall back to the +lsft+ variant when there is no
   ;; rsft-specific behaviour (e/z/s/t below).
   $invert|keyb (t! invert_apps_sort $toggle_omni+rsft_layer)
+
+  b $action_omni+rsft+b
+  f $action_omni+rsft+f
+
   e $action_omni+lsft+e
   a $action_omni+rsft+a
   n $action_omni+rsft+n

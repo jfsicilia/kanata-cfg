@@ -40,6 +40,8 @@ nvim_action_omni+a                 $nvim_select_all
 nvim_action_omni+lsft+a            (push-msg "NOTIFY:Omni combo not implemented!")
 nvim_action_omni+rsft+a            (push-msg "NOTIFY:Omni combo not implemented!")
 
+;; ___TO_SET___ nvim_action_omni+lsft+b            
+;; ___TO_SET___ nvim_action_omni+rsft+b            
 nvim_action_omni+b                 $nvim_pgup
 
 nvim_action_omni+c                 $nvim_copy
@@ -63,6 +65,8 @@ nvim_action_omni+e                 (push-msg "NOTIFY:Omni combo not implemented!
 ;; omni + lsft + e
 nvim_action_omni+lsft+e            (push-msg "NOTIFY:Omni combo not implemented!")
 
+;; ___TO_SET___ nvim_action_omni+lsft+f            
+;; ___TO_SET___ nvim_action_omni+rsft+f            
 ;; omni + f
 ;; If not implemented, defaults to: pgdn
 nvim_action_omni+f                 $nvim_pgdn
