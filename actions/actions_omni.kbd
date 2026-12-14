@@ -68,38 +68,38 @@
 
   (t! 2app_action action_omni $cancel nvim colab)
 
-  (t! 5app_action action_omni+spc $action_lctl+spc nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+spc $action_lctl+spc tmux yazi nvim dolphin obsidian)
 
-  (t! 3app_action action_omni+ent XX yazi tmux dolphin)
+  (t! 3app_action action_omni+ent XX tmux yazi dolphin)
 
   (t! 3app_action action_omni+bspc $delete yazi colab dolphin)
 
-  (t! 5app_action action_omni+a XX nvim yazi tmux dolphin obsidian)
-  (t! 5app_action action_omni+lsft+a XX nvim yazi tmux dolphin obsidian)
-  (t! 5app_action action_omni+rsft+a XX nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+a XX tmux yazi nvim dolphin obsidian)
+  (t! 5app_action action_omni+lsft+a XX tmux yazi nvim dolphin obsidian)
+  (t! 5app_action action_omni+rsft+a XX tmux yazi nvim dolphin obsidian)
 
-  (t! 5app_action action_omni+b $page_up nvim yazi tmux foot obsidian)
+  (t! 5app_action action_omni+b $page_up tmux yazi nvim foot obsidian)
 
-  (t! 6app_action action_omni+c $copy nvim yazi tmux foot dolphin obsidian)
-  (t! 4app_action action_omni+lsft+c $copy_path nvim yazi tmux dolphin)
-  (t! 4app_action action_omni+rsft+c $copy_path nvim yazi tmux dolphin)
-  (t! 4app_action action_omni+c+left XX nvim yazi tmux dolphin)
-  (t! 4app_action action_omni+c+right XX nvim yazi tmux dolphin)
+  (t! 6app_action action_omni+c $copy tmux yazi nvim foot dolphin obsidian)
+  (t! 4app_action action_omni+lsft+c $copy_path tmux yazi nvim dolphin)
+  (t! 4app_action action_omni+rsft+c $copy_path tmux yazi nvim dolphin)
+  (t! 4app_action action_omni+c+left XX tmux yazi nvim dolphin)
+  (t! 4app_action action_omni+c+right XX tmux yazi nvim dolphin)
 
-  (t! 5app_action action_omni+d XX nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+d XX tmux yazi nvim dolphin obsidian)
 
-  (t! 5app_action action_omni+e XX nvim yazi tmux foot dolphin)
-  (t! 5app_action action_omni+lsft+e XX nvim yazi tmux foot dolphin)
+  (t! 5app_action action_omni+e XX tmux yazi nvim foot dolphin)
+  (t! 5app_action action_omni+lsft+e XX tmux yazi nvim foot dolphin)
 
-  (t! 5app_action action_omni+f $page_down nvim yazi tmux foot obsidian)
+  (t! 5app_action action_omni+f $page_down tmux yazi nvim foot obsidian)
 
-  (t! 9app_action action_omni+g XX whatsapp nvim yazi tmux chrome dolphin firefox obsidian zapzap)
+  (t! 9app_action action_omni+g XX whatsapp tmux yazi nvim chrome dolphin firefox obsidian zapzap)
 
   (t! 1app_action action_omni+h $nav_left nvim)
   (t! 0app_action action_omni+lsft+h $shift+nav_left)
   (t! 0app_action action_omni+rsft+h $shift+nav_left)
 
-  (t! 4app_action action_omni+i XX nvim yazi tmux dolphin)
+  (t! 4app_action action_omni+i XX tmux yazi nvim dolphin)
 
   (t! 1app_action action_omni+j $nav_down nvim)
   (t! 0app_action action_omni+lsft+j $shift+nav_down)
@@ -115,82 +115,82 @@
 
   (t! 1app_action action_omni+m $clipboard_history nvim)
 
-  (t! 10app_action action_omni+n XX whatsapp nvim yazi tmux chrome colab dolphin firefox obsidian zapzap)
-  (t! 8app_action action_omni+lsft+n XX whatsapp nvim yazi tmux colab dolphin obsidian zapzap)
-  (t! 8app_action action_omni+rsft+n XX whatsapp nvim yazi tmux colab dolphin obsidian zapzap)
+  (t! 10app_action action_omni+n XX whatsapp tmux yazi nvim chrome colab dolphin firefox obsidian zapzap)
+  (t! 8app_action action_omni+lsft+n XX whatsapp tmux yazi nvim colab dolphin obsidian zapzap)
+  (t! 8app_action action_omni+rsft+n XX whatsapp tmux yazi nvim colab dolphin obsidian zapzap)
 
-  (t! 5app_action action_omni+o $nav_next nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+o $nav_next tmux yazi nvim dolphin obsidian)
 
-  (t! 5app_action action_omni+p $nav_prev nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+p $nav_prev tmux yazi nvim dolphin obsidian)
 
-  (t! 4app_action action_omni+q $windows_close whatsapp nvim tmux zapzap)
+  (t! 4app_action action_omni+q $windows_close whatsapp tmux nvim zapzap)
 
-  (t! 5app_action action_omni+r XX nvim yazi tmux dolphin obsidian)
+  (t! 5app_action action_omni+r XX tmux yazi nvim dolphin obsidian)
 
-  (t! 4app_action action_omni+s XX nvim yazi tmux dolphin)
-  (t! 4app_action action_omni+lsft+s XX nvim yazi tmux dolphin)
+  (t! 4app_action action_omni+s XX tmux yazi nvim dolphin)
+  (t! 4app_action action_omni+lsft+s XX tmux yazi nvim dolphin)
 
-  (t! 4app_action action_omni+t $action_tabs+n nvim yazi tmux dolphin)
-  (t! 3app_action action_omni+lsft+t $action_tabs+lsft+n nvim tmux dolphin)
+  (t! 4app_action action_omni+t $action_tabs+n tmux yazi nvim dolphin)
+  (t! 3app_action action_omni+lsft+t $action_tabs+lsft+n tmux nvim dolphin)
 
-  (t! 4app_action action_omni+u XX nvim yazi tmux dolphin)
+  (t! 4app_action action_omni+u XX tmux yazi nvim dolphin)
 
-  (t! 6app_action action_omni+v $paste nvim yazi tmux foot dolphin obsidian)
+  (t! 6app_action action_omni+v $paste tmux yazi nvim foot dolphin obsidian)
 
-  (t! 4app_action action_omni+w $action_tabs+w nvim yazi tmux dolphin)
+  (t! 4app_action action_omni+w $action_tabs+w tmux yazi nvim dolphin)
 
-  (t! 6app_action action_omni+x $cut nvim yazi tmux foot dolphin obsidian)
-  (t! 4app_action action_omni+x+left XX nvim yazi tmux dolphin)
-  (t! 4app_action action_omni+x+right XX nvim yazi tmux dolphin)
+  (t! 6app_action action_omni+x $cut tmux yazi nvim foot dolphin obsidian)
+  (t! 4app_action action_omni+x+left XX tmux yazi nvim dolphin)
+  (t! 4app_action action_omni+x+right XX tmux yazi nvim dolphin)
   
-  (t! 4app_action action_omni+y XX nvim tmux foot dolphin)
+  (t! 4app_action action_omni+y XX tmux nvim foot dolphin)
 
-  (t! 3app_action action_omni+z $undo nvim tmux dolphin)
-  (t! 3app_action action_omni+lsft+z $redo nvim tmux dolphin)
+  (t! 3app_action action_omni+z $undo tmux nvim dolphin)
+  (t! 3app_action action_omni+lsft+z $redo tmux nvim dolphin)
 
 
-  (t! 3app_action action_omni+0 $tab_goto_0 nvim tmux dolphin)
-  (t! 6app_action action_omni+1 $tab_goto_1 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+2 $tab_goto_2 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+3 $tab_goto_3 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+4 $tab_goto_4 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+5 $tab_goto_5 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+6 $tab_goto_6 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+7 $tab_goto_7 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+8 $tab_goto_8 whatsapp nvim yazi tmux dolphin zapzap)
-  (t! 6app_action action_omni+9 $tab_goto_9 whatsapp nvim yazi tmux dolphin zapzap)
+  (t! 3app_action action_omni+0 $tab_goto_0 tmux nvim dolphin)
+  (t! 6app_action action_omni+1 $tab_goto_1 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+2 $tab_goto_2 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+3 $tab_goto_3 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+4 $tab_goto_4 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+5 $tab_goto_5 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+6 $tab_goto_6 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+7 $tab_goto_7 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+8 $tab_goto_8 whatsapp tmux yazi nvim dolphin zapzap)
+  (t! 6app_action action_omni+9 $tab_goto_9 whatsapp tmux yazi nvim dolphin zapzap)
 
-  (t! 3app_action action_omni+` XX nvim tmux dolphin)
+  (t! 3app_action action_omni+` XX tmux nvim dolphin)
 
-  (t! 3app_action action_omni+- XX nvim tmux dolphin)
+  (t! 3app_action action_omni+- XX tmux nvim dolphin)
 
-  (t! 3app_action action_omni+= XX nvim tmux dolphin)
+  (t! 3app_action action_omni+= XX tmux nvim dolphin)
 
-  (t! 8app_action action_omni+] XX nvim yazi tmux chrome dolphin firefox kiwix obsidian)
+  (t! 8app_action action_omni+] XX tmux yazi nvim chrome dolphin firefox kiwix obsidian)
 
-  (t! 8app_action action_omni+[ XX nvim yazi tmux chrome dolphin firefox kiwix obsidian)
+  (t! 8app_action action_omni+[ XX tmux yazi nvim chrome dolphin firefox kiwix obsidian)
 
-  (t! 5app_action action_omni+\ XX nvim yazi tmux foot dolphin)
-  (t! 3app_action action_omni+lsft+\ XX nvim tmux foot)
-  (t! 2app_action action_omni+rsft+\ XX nvim tmux)
+  (t! 5app_action action_omni+\ XX tmux yazi nvim foot dolphin)
+  (t! 3app_action action_omni+lsft+\ XX tmux nvim foot)
+  (t! 2app_action action_omni+rsft+\ XX tmux nvim)
 
-  (t! 3app_action action_omni+; XX nvim tmux dolphin)
+  (t! 3app_action action_omni+; XX tmux nvim dolphin)
 
-  (t! 4app_action action_omni+' XX nvim yazi tmux dolphin)
+  (t! 4app_action action_omni+' XX tmux yazi nvim dolphin)
 
-  (t! 6app_action action_omni+, $settings whatsapp nvim tmux chrome firefox zapzap)
+  (t! 6app_action action_omni+, $settings whatsapp tmux nvim chrome firefox zapzap)
 
-  (t! 3app_action action_omni+. $tags nvim tmux dolphin)
+  (t! 3app_action action_omni+. $tags tmux nvim dolphin)
   
-  (t! 2app_action action_omni+/ $help nvim tmux)
+  (t! 2app_action action_omni+/ $help tmux nvim)
 
-  (t! 2app_action action_omni+!lmet $desktops_toggle nvim tmux)
+  (t! 2app_action action_omni+!lmet $desktops_toggle tmux nvim)
 
-  (t! 2app_action action_omni+!lalt $panes_toggle nvim tmux)
+  (t! 2app_action action_omni+!lalt $panes_toggle tmux nvim)
 
-  (t! 2app_action action_omni+!lctl $tabs_toggle nvim tmux)
+  (t! 2app_action action_omni+!lctl $tabs_toggle tmux nvim)
 
-  (t! 2app_action action_omni+ralt $apps_toggle nvim tmux)
+  (t! 2app_action action_omni+ralt $apps_toggle tmux nvim)
 
-  (t! 3app_action action_omni+copilot $sessions_toggle nvim tmux dolphin)
+  (t! 3app_action action_omni+copilot $sessions_toggle tmux nvim dolphin)
 )
